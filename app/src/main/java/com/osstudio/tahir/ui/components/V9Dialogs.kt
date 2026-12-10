@@ -772,7 +772,7 @@ fun GitHubPagesDeployDialog(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(10.dp))
-                    .background(p.surfaceAlt)
+                    .background(p.surfaceVariant)
                     .padding(4.dp)
             ) {
                 listOf("Paste HTML", "Local Project (${projects.size})").forEachIndexed { idx, label ->
@@ -836,7 +836,7 @@ fun GitHubPagesDeployDialog(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .clip(RoundedCornerShape(10.dp))
-                                    .background(if (picked) p.primary.copy(alpha = 0.16f) else p.surfaceAlt)
+                                    .background(if (picked) p.primary.copy(alpha = 0.16f) else p.surfaceVariant)
                                     .border(1.dp, if (picked) p.primary else p.border, RoundedCornerShape(10.dp))
                                     .clickable {
                                         selectedProject = proj
@@ -861,7 +861,7 @@ fun GitHubPagesDeployDialog(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(10.dp))
-                    .background(p.surfaceAlt)
+                    .background(p.surfaceVariant)
                     .padding(horizontal = 10.dp, vertical = 6.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {

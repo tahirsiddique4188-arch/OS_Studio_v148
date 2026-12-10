@@ -1631,8 +1631,7 @@ class StudioViewModel(application: Application) : AndroidViewModel(application) 
                         htmlText = if (htmlText.contains("</head>", ignoreCase = true)) {
                             htmlText.replace("</head>", "$pwaHead</head>", ignoreCase = true)
                         } else {
-                            "$pwaHead
-$htmlText"
+                            "$pwaHead\n$htmlText"
                         }
                     }
                     if (!htmlText.contains("serviceWorker.register", ignoreCase = true)) {
@@ -1640,8 +1639,7 @@ $htmlText"
                         htmlText = if (htmlText.contains("</body>", ignoreCase = true)) {
                             htmlText.replace("</body>", "$swScript</body>", ignoreCase = true)
                         } else {
-                            "$htmlText
-$swScript"
+                            "$htmlText\n$swScript"
                         }
                     }
                     indexFile.writeText(htmlText)
